@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 185" width="850" height="185">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030709"/>
+      <stop offset="100%" stop-color="#04100d"/>
+    </linearGradient>
+    <pattern id="gridA" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00ff88" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="850" height="185" rx="14" fill="url(#bgA)"/>
+  <rect width="850" height="185" rx="14" fill="url(#gridA)"/>
+  <rect x="1.5" y="1.5" width="847" height="182" rx="13" fill="none" stroke="#00ff88" stroke-opacity="0.4" stroke-width="1.2"/>
+
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#00ff88">gb7082830-cmyk@android-lab</tspan><tspan fill="#64748b">:~# </tspan><tspan fill="#e2e8f0">cat about.txt</tspan>
+  </text>
+  <line x1="28" y1="46" x2="822" y2="46" stroke="#00ff88" stroke-opacity="0.2"/>
+
+  <text x="28" y="76" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">┌──(</text>
+  <text x="64" y="76" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700">gb7082830-cmyk</text>
+  <text x="182" y="76" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">)─[~]</text>
+
+  <text x="28" y="102" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">└─$ <tspan fill="#e2e8f0">echo $MISSION</tspan></text>
+  <text x="56" y="128" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Building self-contained Android APKs, embedded Node.js/SQLite runtimes,</text>
+  <text x="56" y="148" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">and local OpenAI-compatible AI gateways that run natively on-device.</text>
+
+  <rect x="56" y="160" width="8" height="12" fill="#00ff88">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

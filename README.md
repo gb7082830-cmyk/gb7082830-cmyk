@@ -1,20 +1,41 @@
-# Hi, I'm `gb7082830-cmyk`
+<div align="center">
 
-**Android & AI Systems Builder** focused on self-contained mobile runtimes, local LLM gateways, and developer automation.
+<img src="./svg/hero.svg" alt="gb7082830-cmyk Terminal Hero" width="100%" />
 
----
+<br/><br/>
 
-### Focus Areas
-- **On-Device AI & Local LLM Infrastructure** — Packaging full-stack Node.js/TypeScript gateways and OpenAI-compatible APIs to run natively on Android without external terminals.
-- **Android Packaging & Runtime Engineering** — Custom APK build pipelines (`aapt2`, `d8`, `apksigner`), native ELF library bundling, and foreground services.
-- **Developer Tooling & Automation** — CLI tools, SDK integrations, and reproducible mobile build workflows.
+<img src="./svg/about.svg" alt="About gb7082830-cmyk" width="100%" />
 
----
+<br/><br/>
 
-### Featured Project
-- [**freellmapi-android**](https://github.com/gb7082830-cmyk/freellmapi-android) — Self-contained Android APK packaging of [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) (`co.freellmapi.local`), running Node.js + `node:sqlite` + local `/v1` OpenAI-compatible routing natively on Android with no Termux required.
+<img src="./svg/stack.svg" alt="Toolkit & Stack" width="100%" />
 
----
+<br/><br/>
 
-### Services & Collaboration
-Available for custom Android APK packaging, on-device AI/LLM runtime integration, and developer automation work. Open an issue in a repository to get in touch.
+<img src="./svg/projects.svg" alt="Featured Builds" width="100%" />
+
+<p>
+  <a href="https://github.com/gb7082830-cmyk/freellmapi-android"><strong>FreeLLMAPI-Android</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gb7082830-cmyk/freellmapi-android/releases/latest"><strong>Download APK (v0.16.91)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/gb7082830-cmyk?tab=repositories"><strong>All Repositories →</strong></a>
+</p>
+
+<br/>
+
+<img src="./svg/dashboard.svg" alt="Live GitHub Dashboard" width="100%" />
+
+<br/><br/>
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+
+<br/><br/>
+
+<img src="./svg/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+
+<br/><br/>
+
+<img src="./svg/footer.svg" alt="Session Active Footer" width="100%" />
+
+</div>

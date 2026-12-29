@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 300" width="850" height="300">
+  <defs>
+    <linearGradient id="bgP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030709"/>
+      <stop offset="100%" stop-color="#04100d"/>
+    </linearGradient>
+    <pattern id="gridP" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00ff88" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="850" height="300" rx="14" fill="url(#bgP)"/>
+  <rect width="850" height="300" rx="14" fill="url(#gridP)"/>
+  <rect x="1.5" y="1.5" width="847" height="297" rx="13" fill="none" stroke="#00ff88" stroke-opacity="0.4" stroke-width="1.2"/>
+
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#00ff88">&gt;_ </tspan><tspan fill="#e2e8f0">./featured-builds --run</tspan>
+  </text>
+  <line x1="28" y1="46" x2="822" y2="46" stroke="#00ff88" stroke-opacity="0.2"/>
+
+  <!-- Card 1 -->
+  <rect x="28" y="64" width="386" height="98" rx="12" fill="#04130e" stroke="#00ff88" stroke-opacity="0.5"/>
+  <text x="46" y="92" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">FREELLMAPI-ANDROID</text>
+  <text x="352" y="92" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">[ v0.16.91 ]</text>
+  <text x="46" y="114" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Self-contained local LLM router APK (no Termux)</text>
+  <rect x="46" y="128" width="94" height="22" rx="11" fill="#062218" stroke="#00ff88" stroke-opacity="0.4"/>
+  <text x="93" y="143" text-anchor="middle" fill="#7efcc0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Android APK</text>
+  <text x="396" y="143" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">MIT • arm64-v8a</text>
+
+  <!-- Card 2 -->
+  <rect x="436" y="64" width="386" height="98" rx="12" fill="#041118" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="454" y="92" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">ON-DEVICE APK ENGINE</text>
+  <text x="766" y="92" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">[ live ]</text>
+  <text x="454" y="114" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Zero-Gradle build_apk.py + ELF lib bundling</text>
+  <rect x="454" y="128" width="118" height="22" rx="11" fill="#061a26" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="513" y="143" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">aapt2 + d8 + sign</text>
+  <text x="804" y="143" text-anchor="end" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">API 26 → 35</text>
+
+  <!-- Card 3 -->
+  <rect x="28" y="180" width="386" height="98" rx="12" fill="#041118" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="46" y="208" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">ADAPTIVE DEVICE UI</text>
+  <text x="352" y="208" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">[ native ]</text>
+  <text x="46" y="230" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Auto-detects model, ABI, cutout, theme &amp; dp size</text>
+  <rect x="46" y="244" width="108" height="22" rx="11" fill="#061a26" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="100" y="259" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">ForegroundSvc</text>
+  <text x="396" y="259" text-anchor="end" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">127.0.0.1:3001</text>
+
+  <!-- Card 4 -->
+  <rect x="436" y="180" width="386" height="98" rx="12" fill="#04130e" stroke="#00ff88" stroke-opacity="0.4"/>
+  <text x="454" y="208" fill="#00ff88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="800">SERVICES &amp; COLLAB</text>
+  <text x="760" y="208" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">[ open ]</text>
+  <text x="454" y="230" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Custom Android APK builds &amp; local AI automation</text>
+  <rect x="454" y="244" width="102" height="22" rx="11" fill="#062218" stroke="#00ff88" stroke-opacity="0.4"/>
+  <text x="505" y="259" text-anchor="middle" fill="#7efcc0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Consulting</text>
+  <text x="804" y="259" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Open an Issue →</text>
+</svg>
