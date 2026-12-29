@@ -16,7 +16,5 @@
 
 ---
 
-### Support & Sponsorship
-If these Android builds or open-source tools save you time, you can support ongoing development and maintenance:
-- **GitHub Sponsors:** [Sponsor `@gb7082830-cmyk`](https://github.com/sponsors/gb7082830-cmyk)
-- **Custom Builds & Consulting:** Open an issue in a repository to discuss custom Android packaging, on-device AI integrations, or automation tooling.
+### Services & Collaboration
+Available for custom Android APK packaging, on-device AI/LLM runtime integration, and developer automation work. Open an issue in a repository to get in touch.
